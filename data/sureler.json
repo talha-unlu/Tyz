@@ -1,0 +1,365 @@
+[
+ {
+  "no": 1,
+  "ad": "Fâtiha",
+  "arapca": "الفاتحة",
+  "ayetSayisi": 7,
+  "ayetler": [
+   {
+    "no": 1,
+    "metin": "بِسۡمِ ٱللَّهِ ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ",
+    "meal": "Rahman ve Rahim olan Allah'ın adıyla"
+   },
+   {
+    "no": 2,
+    "metin": "ٱلۡحَمۡدُ لِلَّهِ رَبِّ ٱلۡعَٰلَمِينَ",
+    "meal": "Hamd, Alemlerin Rabbi Allah'a mahsustur"
+   },
+   {
+    "no": 3,
+    "metin": "ٱلرَّحۡمَٰنِ ٱلرَّحِيمِ",
+    "meal": "O Rahman ve Rahim'dir"
+   },
+   {
+    "no": 4,
+    "metin": "مَٰلِكِ يَوۡمِ ٱلدِّينِ",
+    "meal": "Din Gününün sahibidir"
+   },
+   {
+    "no": 5,
+    "metin": "إِيَّاكَ نَعۡبُدُ وَإِيَّاكَ نَسۡتَعِينُ",
+    "meal": "Ancak Sana kulluk eder ve yalnız Senden yardım dileriz"
+   },
+   {
+    "no": 6,
+    "metin": "ٱهۡدِنَا ٱلصِّرَٰطَ ٱلۡمُسۡتَقِيمَ",
+    "meal": "Bizi doğru yola eriştir"
+   },
+   {
+    "no": 7,
+    "metin": "صِرَٰطَ ٱلَّذِينَ أَنۡعَمۡتَ عَلَيۡهِمۡ غَيۡرِ ٱلۡمَغۡضُوبِ عَلَيۡهِمۡ وَلَا ٱلضَّآلِّينَ",
+    "meal": "Nimete erdirdiğin kimselerin yoluna; gazaba uğrayanların, ya da sapıtanların yoluna değil"
+   }
+  ]
+ },
+ {
+  "no": 105,
+  "ad": "Fîl",
+  "arapca": "الفيل",
+  "ayetSayisi": 5,
+  "ayetler": [
+   {
+    "no": 1,
+    "metin": "أَلَمۡ تَرَ كَيۡفَ فَعَلَ رَبُّكَ بِأَصۡحَٰبِ ٱلۡفِيلِ",
+    "meal": "Fil sahiplerine Rabbinin ne ettiğini görmedin mi"
+   },
+   {
+    "no": 2,
+    "metin": "أَلَمۡ يَجۡعَلۡ كَيۡدَهُمۡ فِي تَضۡلِيلٖ",
+    "meal": "Onların düzenlerini boşa çıkarmadı mı"
+   },
+   {
+    "no": 3,
+    "metin": "وَأَرۡسَلَ عَلَيۡهِمۡ طَيۡرًا أَبَابِيلَ",
+    "meal": "Onların üzerine, sert taşlar atan sürülerle kuşlar gönderdi"
+   },
+   {
+    "no": 4,
+    "metin": "تَرۡمِيهِم بِحِجَارَةٖ مِّن سِجِّيلٖ",
+    "meal": "Onların üzerine, sert taşlar atan sürülerle kuşlar gönderdi"
+   },
+   {
+    "no": 5,
+    "metin": "فَجَعَلَهُمۡ كَعَصۡفٖ مَّأۡكُولِۭ",
+    "meal": "Sonunda onları, yenilmiş ekin gibi yaptı"
+   }
+  ]
+ },
+ {
+  "no": 106,
+  "ad": "Kureyş",
+  "arapca": "قريش",
+  "ayetSayisi": 4,
+  "ayetler": [
+   {
+    "no": 1,
+    "metin": "لِإِيلَٰفِ قُرَيۡشٍ",
+    "meal": "Kureyş kabilesinin yaz ve kış yolculuklarında uzlaşması ve anlaşması sağlanmıştır"
+   },
+   {
+    "no": 2,
+    "metin": "إِۦلَٰفِهِمۡ رِحۡلَةَ ٱلشِّتَآءِ وَٱلصَّيۡفِ",
+    "meal": "Kureyş kabilesinin yaz ve kış yolculuklarında uzlaşması ve anlaşması sağlanmıştır"
+   },
+   {
+    "no": 3,
+    "metin": "فَلۡيَعۡبُدُواْ رَبَّ هَٰذَا ٱلۡبَيۡتِ",
+    "meal": "Öyleyse kendilerini açken doyuran ve korku içindeyken güven veren bu Ev'in (Kabe'nin) Rabbine kulluk etsinler"
+   },
+   {
+    "no": 4,
+    "metin": "ٱلَّذِيٓ أَطۡعَمَهُم مِّن جُوعٖ وَءَامَنَهُم مِّنۡ خَوۡفِۭ",
+    "meal": "Öyleyse kendilerini açken doyuran ve korku içindeyken güven veren bu Ev'in (Kabe'nin) Rabbine kulluk etsinler"
+   }
+  ]
+ },
+ {
+  "no": 107,
+  "ad": "Mâûn",
+  "arapca": "الماعون",
+  "ayetSayisi": 7,
+  "ayetler": [
+   {
+    "no": 1,
+    "metin": "أَرَءَيۡتَ ٱلَّذِي يُكَذِّبُ بِٱلدِّينِ",
+    "meal": "Dini yalan sayanı gördün mü"
+   },
+   {
+    "no": 2,
+    "metin": "فَذَٰلِكَ ٱلَّذِي يَدُعُّ ٱلۡيَتِيمَ",
+    "meal": "Öksüzü kakıştıran, yoksulu doyurmaya yanaşmayan kimse işte odur"
+   },
+   {
+    "no": 3,
+    "metin": "وَلَا يَحُضُّ عَلَىٰ طَعَامِ ٱلۡمِسۡكِينِ",
+    "meal": "Öksüzü kakıştıran, yoksulu doyurmaya yanaşmayan kimse işte odur"
+   },
+   {
+    "no": 4,
+    "metin": "فَوَيۡلٞ لِّلۡمُصَلِّينَ",
+    "meal": "Vay o namaz kılanların haline ki"
+   },
+   {
+    "no": 5,
+    "metin": "ٱلَّذِينَ هُمۡ عَن صَلَاتِهِمۡ سَاهُونَ",
+    "meal": "Onlar kıldıkları namazdan gafildirler"
+   },
+   {
+    "no": 6,
+    "metin": "ٱلَّذِينَ هُمۡ يُرَآءُونَ",
+    "meal": "Onlar gösteriş yaparlar"
+   },
+   {
+    "no": 7,
+    "metin": "وَيَمۡنَعُونَ ٱلۡمَاعُونَ",
+    "meal": "Onlar basit şeyleri dahi vermezler"
+   }
+  ]
+ },
+ {
+  "no": 108,
+  "ad": "Kevser",
+  "arapca": "الكوثر",
+  "ayetSayisi": 3,
+  "ayetler": [
+   {
+    "no": 1,
+    "metin": "إِنَّآ أَعۡطَيۡنَٰكَ ٱلۡكَوۡثَرَ",
+    "meal": "Doğrusu sana pek çok nimet vermişizdir"
+   },
+   {
+    "no": 2,
+    "metin": "فَصَلِّ لِرَبِّكَ وَٱنۡحَرۡ",
+    "meal": "Öyleyse Rabbin için namaz kıl, kurban kes"
+   },
+   {
+    "no": 3,
+    "metin": "إِنَّ شَانِئَكَ هُوَ ٱلۡأَبۡتَرُ",
+    "meal": "Doğrusu adı sanı ortadan kalkacak olan, sana kin tutan kimsedir"
+   }
+  ]
+ },
+ {
+  "no": 109,
+  "ad": "Kâfirûn",
+  "arapca": "الكافرون",
+  "ayetSayisi": 6,
+  "ayetler": [
+   {
+    "no": 1,
+    "metin": "قُلۡ يَـٰٓأَيُّهَا ٱلۡكَٰفِرُونَ",
+    "meal": "De ki: \"Ey inkarcılar"
+   },
+   {
+    "no": 2,
+    "metin": "لَآ أَعۡبُدُ مَا تَعۡبُدُونَ",
+    "meal": "Ben sizin taptıklarınıza tapmam"
+   },
+   {
+    "no": 3,
+    "metin": "وَلَآ أَنتُمۡ عَٰبِدُونَ مَآ أَعۡبُدُ",
+    "meal": "Benim taptığıma da sizler tapmazsınız"
+   },
+   {
+    "no": 4,
+    "metin": "وَلَآ أَنَا۠ عَابِدٞ مَّا عَبَدتُّمۡ",
+    "meal": "Ben de sizin taptığınıza tapacak değilim"
+   },
+   {
+    "no": 5,
+    "metin": "وَلَآ أَنتُمۡ عَٰبِدُونَ مَآ أَعۡبُدُ",
+    "meal": "Benim taptığıma da sizler tapmıyorsunuz"
+   },
+   {
+    "no": 6,
+    "metin": "لَكُمۡ دِينُكُمۡ وَلِيَ دِينِ",
+    "meal": "Sizin dininiz size, benim dinim banadır"
+   }
+  ]
+ },
+ {
+  "no": 110,
+  "ad": "Nasr",
+  "arapca": "النصر",
+  "ayetSayisi": 3,
+  "ayetler": [
+   {
+    "no": 1,
+    "metin": "إِذَا جَآءَ نَصۡرُ ٱللَّهِ وَٱلۡفَتۡحُ",
+    "meal": "Allah'ın yardımı ve zafer günü gelip, insanların Allah'ın dinine akın akın girdiklerini görünce, Rabbini överek tesbih et; O'ndan bağışlama dile, çünkü O, tevbeleri daima kabul edendir"
+   },
+   {
+    "no": 2,
+    "metin": "وَرَأَيۡتَ ٱلنَّاسَ يَدۡخُلُونَ فِي دِينِ ٱللَّهِ أَفۡوَاجٗا",
+    "meal": "Allah'ın yardımı ve zafer günü gelip, insanların Allah'ın dinine akın akın girdiklerini görünce, Rabbini överek tesbih et; O'ndan bağışlama dile, çünkü O, tevbeleri daima kabul edendir"
+   },
+   {
+    "no": 3,
+    "metin": "فَسَبِّحۡ بِحَمۡدِ رَبِّكَ وَٱسۡتَغۡفِرۡهُۚ إِنَّهُۥ كَانَ تَوَّابَۢا",
+    "meal": "Allah'ın yardımı ve zafer günü gelip, insanların Allah'ın dinine akın akın girdiklerini görünce, Rabbini överek tesbih et; O'ndan bağışlama dile, çünkü O, tevbeleri daima kabul edendir"
+   }
+  ]
+ },
+ {
+  "no": 111,
+  "ad": "Tebbet",
+  "arapca": "المسد",
+  "ayetSayisi": 5,
+  "ayetler": [
+   {
+    "no": 1,
+    "metin": "تَبَّتۡ يَدَآ أَبِي لَهَبٖ وَتَبَّ",
+    "meal": "Ebu Leheb'in elleri kurusun; kurudu da"
+   },
+   {
+    "no": 2,
+    "metin": "مَآ أَغۡنَىٰ عَنۡهُ مَالُهُۥ وَمَا كَسَبَ",
+    "meal": "Malı ve kazandığı kendisine fayda vermedi"
+   },
+   {
+    "no": 3,
+    "metin": "سَيَصۡلَىٰ نَارٗا ذَاتَ لَهَبٖ",
+    "meal": "Alevli ateşe yaslanacaktır"
+   },
+   {
+    "no": 4,
+    "metin": "وَٱمۡرَأَتُهُۥ حَمَّالَةَ ٱلۡحَطَبِ",
+    "meal": "Karısı da, boynunda bir ip olduğu halde ona odun taşıyacaktır"
+   },
+   {
+    "no": 5,
+    "metin": "فِي جِيدِهَا حَبۡلٞ مِّن مَّسَدِۭ",
+    "meal": "Karısı da, boynunda bir ip olduğu halde ona odun taşıyacaktır"
+   }
+  ]
+ },
+ {
+  "no": 112,
+  "ad": "İhlâs",
+  "arapca": "الإخلاص",
+  "ayetSayisi": 4,
+  "ayetler": [
+   {
+    "no": 1,
+    "metin": "قُلۡ هُوَ ٱللَّهُ أَحَدٌ",
+    "meal": "De ki: O Allah bir tektir"
+   },
+   {
+    "no": 2,
+    "metin": "ٱللَّهُ ٱلصَّمَدُ",
+    "meal": "Allah her şeyden müstağni ve her şey O'na muhtaçtır"
+   },
+   {
+    "no": 3,
+    "metin": "لَمۡ يَلِدۡ وَلَمۡ يُولَدۡ",
+    "meal": "O doğurmamış ve doğmamıştır"
+   },
+   {
+    "no": 4,
+    "metin": "وَلَمۡ يَكُن لَّهُۥ كُفُوًا أَحَدُۢ",
+    "meal": "Hiçbir şey O'na denk değildir"
+   }
+  ]
+ },
+ {
+  "no": 113,
+  "ad": "Felak",
+  "arapca": "الفلق",
+  "ayetSayisi": 5,
+  "ayetler": [
+   {
+    "no": 1,
+    "metin": "قُلۡ أَعُوذُ بِرَبِّ ٱلۡفَلَقِ",
+    "meal": "De ki: \"Yaratıkların şerrinden, bastırdığı zaman karanlığın şerrinden, düğümlere nefes eden büyücülerin şerrinden, hased ettiği zaman hasedcilerin şerrinden, tan yerini ağartan Rabbe sığınırım"
+   },
+   {
+    "no": 2,
+    "metin": "مِن شَرِّ مَا خَلَقَ",
+    "meal": "De ki: \"Yaratıkların şerrinden, bastırdığı zaman karanlığın şerrinden, düğümlere nefes eden büyücülerin şerrinden, hased ettiği zaman hasedcilerin şerrinden, tan yerini ağartan Rabbe sığınırım"
+   },
+   {
+    "no": 3,
+    "metin": "وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ",
+    "meal": "De ki: \"Yaratıkların şerrinden, bastırdığı zaman karanlığın şerrinden, düğümlere nefes eden büyücülerin şerrinden, hased ettiği zaman hasedcilerin şerrinden, tan yerini ağartan Rabbe sığınırım"
+   },
+   {
+    "no": 4,
+    "metin": "وَمِن شَرِّ ٱلنَّفَّـٰثَٰتِ فِي ٱلۡعُقَدِ",
+    "meal": "De ki: \"Yaratıkların şerrinden, bastırdığı zaman karanlığın şerrinden, düğümlere nefes eden büyücülerin şerrinden, hased ettiği zaman hasedcilerin şerrinden, tan yerini ağartan Rabbe sığınırım"
+   },
+   {
+    "no": 5,
+    "metin": "وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ",
+    "meal": "De ki: \"Yaratıkların şerrinden, bastırdığı zaman karanlığın şerrinden, düğümlere nefes eden büyücülerin şerrinden, hased ettiği zaman hasedcilerin şerrinden, tan yerini ağartan Rabbe sığınırım"
+   }
+  ]
+ },
+ {
+  "no": 114,
+  "ad": "Nâs",
+  "arapca": "الناس",
+  "ayetSayisi": 6,
+  "ayetler": [
+   {
+    "no": 1,
+    "metin": "قُلۡ أَعُوذُ بِرَبِّ ٱلنَّاسِ",
+    "meal": "De ki: \"İnsanlardan ve cinlerden ve insanların gönüllerine vesvese veren o sinsi vesvesecinin şerrinden, insanların Tanrısı, insanların Hükümranı ve insanların Rabbi olan Allah'a sığınırım"
+   },
+   {
+    "no": 2,
+    "metin": "مَلِكِ ٱلنَّاسِ",
+    "meal": "De ki: \"İnsanlardan ve cinlerden ve insanların gönüllerine vesvese veren o sinsi vesvesecinin şerrinden, insanların Tanrısı, insanların Hükümranı ve insanların Rabbi olan Allah'a sığınırım"
+   },
+   {
+    "no": 3,
+    "metin": "إِلَٰهِ ٱلنَّاسِ",
+    "meal": "De ki: \"İnsanlardan ve cinlerden ve insanların gönüllerine vesvese veren o sinsi vesvesecinin şerrinden, insanların Tanrısı, insanların Hükümranı ve insanların Rabbi olan Allah'a sığınırım"
+   },
+   {
+    "no": 4,
+    "metin": "مِن شَرِّ ٱلۡوَسۡوَاسِ ٱلۡخَنَّاسِ",
+    "meal": "De ki: \"İnsanlardan ve cinlerden ve insanların gönüllerine vesvese veren o sinsi vesvesecinin şerrinden, insanların Tanrısı, insanların Hükümranı ve insanların Rabbi olan Allah'a sığınırım"
+   },
+   {
+    "no": 5,
+    "metin": "ٱلَّذِي يُوَسۡوِسُ فِي صُدُورِ ٱلنَّاسِ",
+    "meal": "De ki: \"İnsanlardan ve cinlerden ve insanların gönüllerine vesvese veren o sinsi vesvesecinin şerrinden, insanların Tanrısı, insanların Hükümranı ve insanların Rabbi olan Allah'a sığınırım"
+   },
+   {
+    "no": 6,
+    "metin": "مِنَ ٱلۡجِنَّةِ وَٱلنَّاسِ",
+    "meal": "De ki: \"İnsanlardan ve cinlerden ve insanların gönüllerine vesvese veren o sinsi vesvesecinin şerrinden, insanların Tanrısı, insanların Hükümranı ve insanların Rabbi olan Allah'a sığınırım"
+   }
+  ]
+ }
+]

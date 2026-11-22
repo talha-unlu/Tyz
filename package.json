@@ -1,0 +1,13 @@
+{
+  "name": "harf-bahcesi",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Çocuklar için oyunlarla Elif Ba ve kısa sureler (PWA).",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "test": "node --test tests/*.test.mjs",
+    "kayit-listesi": "node tools/kayit-listesi.mjs > audio/KAYIT_LISTESI.md"
+  },
+  "license": "UNLICENSED"
+}

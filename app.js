@@ -3,7 +3,7 @@ import { sesleriYukle, sesAyarla, efekt } from "./ses.js";
 import * as O from "./oyunlar.js";
 
 const { el } = O;
-const ANAHTAR = "harfbahcesi.v1";
+const ANAHTAR = "zehraelifba.v1";
 const ekran = document.getElementById("ekran");
 
 // ---------- Durum (yalnız bu cihazda saklanır) ----------
@@ -101,7 +101,7 @@ function karsilama() {
   ekran.replaceChildren(
     el("div", { class: "karsilama" },
       maskot(140),
-      el("h1", {}, "Harf Bahçesi"),
+      el("h1", {}, "Zehra Elif Ba"),
       el("p", {}, "Merhaba! Ben Fıstık. Elif Ba'yı birlikte oyun oynayarak öğrenelim mi?"),
       giris,
       el("button", { class: "buyuk-dugme", onclick: () => { durum.ad = giris.value.trim(); durum.basladi = true; kaydet(); harita(); } }, "Başlayalım ▶"))

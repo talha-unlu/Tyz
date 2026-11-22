@@ -1,5 +1,5 @@
 // Çevrimdışı çalışma: uygulama dosyaları önbelleğe alınır.
-const SURUM = "harfbahcesi-v0.1.0";
+const SURUM = "zehraelifba-v0.1.0";
 const DOSYALAR = [
   "./", "index.html", "styles.css", "app.js", "oyunlar.js", "ses.js",
   "data/harfler.js", "data/sureler.json", "audio/manifest.json", "manifest.webmanifest",

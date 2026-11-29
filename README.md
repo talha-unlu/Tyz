@@ -26,7 +26,13 @@ npm start      # http://localhost:8080
 npm test       # veri bütünlüğü testleri
 ```
 
-Derleme adımı yoktur; dosyalar doğrudan sunulur (Cloudflare Pages, GitHub Pages vb.).
+Derleme adımı yoktur; dosyalar doğrudan sunulur.
+
+## Önizleme
+
+`main` dalına her gönderimde testler çalışır ve uygulama GitHub Pages'e yayımlanır: https://talha-unlu.github.io/Tyz/
+
+İlk kurulumda bir kez: Settings → Pages → Source: **GitHub Actions**.
 
 ## Ses kayıtları
 
